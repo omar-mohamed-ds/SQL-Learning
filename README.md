@@ -34,3 +34,52 @@ Microsoft SQL Server
 
 - [x] Day 1: SQL Basics
 - [ ] Day 2: More SQL Practice
+
+## Day 2 - DDL & DML
+
+### 1. Data Definition Language (DDL)
+
+Learned how to define and modify database structures.
+
+**Commands Covered:**
+
+- `CREATE TABLE`: Create a new table.
+- `ALTER TABLE`: Modify an existing table.
+- `DROP TABLE`: Delete a table.
+
+**Practical Work:**
+
+- Created a `person` table.
+- Defined columns and data types.
+- Added a Primary Key constraint.
+- Added a new column using ALTER.
+- Practiced dropping a table.
+
+### 2. Data Manipulation Language (DML)
+
+Learned how to manipulate data stored in database tables.
+
+**Commands Covered:**
+
+- `INSERT INTO`: Insert new records.
+- `UPDATE`: Modify existing records.
+- `DELETE`: Delete selected records.
+- `TRUNCATE TABLE`: Remove all records from a table.
+
+**Practical Work:**
+
+- Inserted multiple records into the `customers` table.
+- Used `NULL` values.
+- Updated records using `WHERE`.
+- Deleted selected records.
+- Practiced TRUNCATE.
+
+### Files
+
+- `DDL.sql`
+- `DML.sql`
+
+### Progress
+
+- [x] Day 1: SQL Basics
+- [x] Day 2: DDL & DML
